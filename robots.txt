@@ -1,0 +1,6 @@
+User-agent: *
+Allow: /
+Sitemap: https://pifra-registration.onrender.com/sitemap.xml
+
+
+
